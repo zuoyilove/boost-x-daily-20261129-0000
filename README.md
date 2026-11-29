@@ -1,3 +1,7 @@
+[![make.fun · boost-x-daily-20261129-0000](https://make.fun/badge/boost-x-daily-20261129-0000.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-0000/zuoyilove/boost-x-daily-20261129-0000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-0000/zuoyilove/boost-x-daily-20261129-0000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-0000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-0000)
+
 # Boost make.fun's newest posts on X — entry by @zuoyi1919810
 
 This repository is my entry for the make.fun bounty
